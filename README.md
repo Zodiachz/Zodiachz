@@ -1,38 +1,125 @@
-# Akram
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
+  <img alt="ZODIAC — Full-stack, game backend &amp; security engineer" src="profile/cards/header-dark.svg" width="100%">
+</picture>
+</p>
 
-**Full-stack & game backend engineer** — Algeria 🇩🇿
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
+  <img alt="About — git log graph" src="profile/cards/about-dark.svg" width="100%">
+</picture>
+</p>
 
-I build and operate complete online platforms end to end: real-time game servers, web applications, bots and the infrastructure underneath.
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
+  <img alt="Technical stack" src="profile/cards/stack-dark.svg" width="100%">
+</picture>
+</p>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
+  <img alt="GitHub stats" src="profile/cards/stats-dark.svg" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
+  <img alt="GitHub languages breakdown" src="profile/cards/languages-dark.svg" width="49%">
+</picture>
+</p>
 
-### Engineering
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
+  <img alt="GitHub contribution graph and streak" src="profile/cards/streak-dark.svg" width="100%">
+</picture>
+</p>
 
-- **Real-time multiplayer:** matchmaking, lobbies, ranked systems, authoritative match servers
-- **Web platforms:** e-commerce, wallets & payments, marketplaces, admin dashboards, PWA
-- **Infrastructure:** Linux, nginx, Redis, PostgreSQL, anti-DDoS, monitoring, automated backups
-- **Security:** anti-cheat systems, abuse detection, server-side validation
-- **Automation:** Discord bots, alerting, internal tooling
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-header-light.svg">
+  <img alt="Featured projects" src="profile/cards/projects-header-dark.svg" width="100%">
+</picture>
+</p>
 
----
+<p align="center">
+<a href="https://github.com/Zodiachz/HZProtect">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
+    <img alt="HZProtect — Source-integrated C++ Windows binary protection SDK with anti-debug, anti-tamper &amp; Ed25519 licensing." src="profile/cards/project-1-dark.svg" width="49%">
+  </picture>
+</a>
+<a href="https://github.com/Zodiachz/HZtranslator">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
+    <img alt="HZtranslator — System-wide Windows translator for selected text &amp; live screen OCR powered by DeepL and Google." src="profile/cards/project-2-dark.svg" width="49%">
+  </picture>
+</a>
+</p>
 
-### Stack
+<p align="center">
+<a href="https://github.com/Zodiachz/HZPackets">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
+    <img alt="HZPackets — Native x64/x86 Winsock2 &amp; ENet packet interceptor, hex/LE protocol inspector, and replay studio." src="profile/cards/project-3-dark.svg" width="49%">
+  </picture>
+</a>
+<a href="https://github.com/Zodiachz/vps-neural-map">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
+    <img alt="vps-neural-map — Live 3D neural network visualizer for Linux servers: processes, sockets, services, DBs &amp; firewall." src="profile/cards/project-4-dark.svg" width="49%">
+  </picture>
+</a>
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
+<p align="center">
+<a href="https://github.com/Zodiachz">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
+    <img alt="GitHub (@Zodiachz)" src="profile/cards/link-1-dark.svg" width="23%">
+  </picture>
+</a>
+<a href="mailto:mebarkiakram37@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
+    <img alt="Email (mebarkiakram37)" src="profile/cards/link-2-dark.svg" width="23%">
+  </picture>
+</a>
+<a href="https://hyperszone.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
+    <img alt="HYPERS (hyperszone.com)" src="profile/cards/link-3-dark.svg" width="23%">
+  </picture>
+</a>
+<a href="https://www.reddit.com/user/Prestigious-Head9590">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
+    <img alt="Reddit (u/Prestigious-Head)" src="profile/cards/link-4-dark.svg" width="23%">
+  </picture>
+</a>
+</p>
 
----
-
-### In production
-
-- Live multiplayer platform: **35+ services** on self-managed Linux infrastructure
-- Game servers, web store, admin panel and bots, designed, built and maintained solo
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
+  <img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-dark.svg" width="100%">
+</picture>
+</p>
