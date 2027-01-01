@@ -15,9 +15,13 @@
   },
   "about": [
     {
-      "message": "hypers-robrun: ESP stale-world + camera offset fixes live (286e573d) — branch ui-b25 pushed",
+      "message": "HZPackets: Auto Replay page pushed (c2be88c); hypers-robrun ui-b25 pushed (2b9c154)",
       "date": "today",
       "head": true
+    },
+    {
+      "message": "hypers-robrun: ESP stale-world + camera offset fixes live (286e573d) — branch ui-b25 pushed",
+      "date": "recently"
     },
     {
       "message": "HZPackets: ENet payload replay (HZNative_SendEnetPacket) — resend edited ENet rows through the live game peer",
@@ -26,10 +30,6 @@
     {
       "message": "shipping HZPackets v2.0 — native Winsock2 & ENet packet studio",
       "date": "recently"
-    },
-    {
-      "message": "building Windows hooking, hex/LE decoding & protocol tools",
-      "date": "this week"
     },
     {
       "message": "init: full-stack & real-time multiplayer systems, Algeria",
