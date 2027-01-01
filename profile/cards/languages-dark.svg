@@ -83,35 +83,35 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
       <g class="ll ll0">
         <rect x="304" y="80" width="14" height="14" rx="3" fill="#22D3EE"/>
         <text x="328" y="92" font-size="15" font-weight="700" fill="#F5F5F5">C++</text>
-        <text x="594" y="92" text-anchor="end" font-size="14" font-weight="400" fill="#7E949B">35.7%</text>
+        <text x="594" y="92" text-anchor="end" font-size="14" font-weight="400" fill="#7E949B">35.8%</text>
       </g>
     
 
       <g class="ll ll1">
         <rect x="304" y="118" width="14" height="14" rx="3" fill="#38BDF8"/>
         <text x="328" y="130" font-size="15" font-weight="700" fill="#F5F5F5">C#</text>
-        <text x="594" y="130" text-anchor="end" font-size="14" font-weight="400" fill="#7E949B">26.8%</text>
+        <text x="594" y="130" text-anchor="end" font-size="14" font-weight="400" fill="#7E949B">27.0%</text>
       </g>
     
 
       <g class="ll ll2">
         <rect x="304" y="156" width="14" height="14" rx="3" fill="#8EF56B"/>
         <text x="328" y="168" font-size="15" font-weight="700" fill="#F5F5F5">JavaScript</text>
-        <text x="594" y="168" text-anchor="end" font-size="14" font-weight="400" fill="#7E949B">23.8%</text>
+        <text x="594" y="168" text-anchor="end" font-size="14" font-weight="400" fill="#7E949B">23.6%</text>
       </g>
     
 
       <g class="ll ll3">
         <rect x="304" y="194" width="14" height="14" rx="3" fill="#A78BFA"/>
         <text x="328" y="206" font-size="15" font-weight="700" fill="#F5F5F5">Python</text>
-        <text x="594" y="206" text-anchor="end" font-size="14" font-weight="400" fill="#7E949B">8.2%</text>
+        <text x="594" y="206" text-anchor="end" font-size="14" font-weight="400" fill="#7E949B">8.1%</text>
       </g>
     
 
       <g class="ll ll4">
         <rect x="304" y="232" width="14" height="14" rx="3" fill="#F59E0B"/>
         <text x="328" y="244" font-size="15" font-weight="700" fill="#F5F5F5">HTML</text>
-        <text x="594" y="244" text-anchor="end" font-size="14" font-weight="400" fill="#7E949B">2.2%</text>
+        <text x="594" y="244" text-anchor="end" font-size="14" font-weight="400" fill="#7E949B">2.1%</text>
       </g>
     
 
