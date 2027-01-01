@@ -9,15 +9,19 @@
     "crop": {
       "left": 0.24,
       "top": 0.02,
-      "width": 0.50,
-      "height": 0.50
+      "width": 0.5,
+      "height": 0.5
     }
   },
   "about": [
     {
-      "message": "shipping HZPackets v2.0 — native Winsock2 & ENet packet studio",
+      "message": "HZPackets: ENet payload replay (HZNative_SendEnetPacket) — resend edited ENet rows through the live game peer",
       "date": "today",
       "head": true
+    },
+    {
+      "message": "shipping HZPackets v2.0 — native Winsock2 & ENet packet studio",
+      "date": "recently"
     },
     {
       "message": "building Windows hooking, hex/LE decoding & protocol tools",
@@ -28,31 +32,75 @@
       "date": "last month"
     },
     {
-      "message": "open-sourced vps-neural-map, port-sentinel & git-redact",
-      "date": "Sep 2026"
-    },
-    {
       "message": "init: full-stack & real-time multiplayer systems, Algeria",
       "date": "2024"
     }
   ],
   "stack": [
-    { "name": "C++", "icon": "siCplusplus" },
-    { "name": "C#", "icon": "custom:csharp" },
-    { "name": "Rust", "icon": "siRust" },
-    { "name": "Go", "icon": "siGo" },
-    { "name": "Node.js", "icon": "siNodedotjs" },
-    { "name": "TypeScript", "icon": "siTypescript" },
-    { "name": "Python", "icon": "siPython" },
-    { "name": "PostgreSQL", "icon": "siPostgresql" },
-    { "name": "Redis", "icon": "siRedis" },
-    { "name": "Linux", "icon": "siLinux" },
-    { "name": "Docker", "icon": "siDocker" },
-    { "name": "Nginx", "icon": "siNginx" },
-    { "name": "Unity", "icon": "siUnity" },
-    { "name": "Git", "icon": "siGit" },
-    { "name": "Ghidra", "icon": "custom:ghidra" },
-    { "name": "Wireshark", "icon": "siWireshark" }
+    {
+      "name": "C++",
+      "icon": "siCplusplus"
+    },
+    {
+      "name": "C#",
+      "icon": "custom:csharp"
+    },
+    {
+      "name": "Rust",
+      "icon": "siRust"
+    },
+    {
+      "name": "Go",
+      "icon": "siGo"
+    },
+    {
+      "name": "Node.js",
+      "icon": "siNodedotjs"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "siPostgresql"
+    },
+    {
+      "name": "Redis",
+      "icon": "siRedis"
+    },
+    {
+      "name": "Linux",
+      "icon": "siLinux"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "Nginx",
+      "icon": "siNginx"
+    },
+    {
+      "name": "Unity",
+      "icon": "siUnity"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "Ghidra",
+      "icon": "custom:ghidra"
+    },
+    {
+      "name": "Wireshark",
+      "icon": "siWireshark"
+    }
   ],
   "projects": [
     {
@@ -61,7 +109,11 @@
       "description": "Source-integrated C++ Windows binary protection SDK with anti-debug, anti-tamper & Ed25519 licensing.",
       "language": "C++",
       "languageColor": "#38BDF8",
-      "tags": ["anti-tamper", "win32", "security"]
+      "tags": [
+        "anti-tamper",
+        "win32",
+        "security"
+      ]
     },
     {
       "name": "HZtranslator",
@@ -69,7 +121,11 @@
       "description": "System-wide Windows translator for selected text & live screen OCR powered by DeepL and Google.",
       "language": "C++",
       "languageColor": "#38BDF8",
-      "tags": ["win32", "ocr", "deepl"]
+      "tags": [
+        "win32",
+        "ocr",
+        "deepl"
+      ]
     },
     {
       "name": "HZPackets",
@@ -77,7 +133,11 @@
       "description": "Native x64/x86 Winsock2 & ENet packet interceptor, hex/LE protocol inspector, and replay studio.",
       "language": "C#",
       "languageColor": "#8EF56B",
-      "tags": ["winsock2", "enet", "reversing"]
+      "tags": [
+        "winsock2",
+        "enet",
+        "reversing"
+      ]
     },
     {
       "name": "vps-neural-map",
@@ -85,7 +145,11 @@
       "description": "Live 3D neural network visualizer for Linux servers: processes, sockets, services, DBs & firewall.",
       "language": "JavaScript",
       "languageColor": "#FACC15",
-      "tags": ["linux", "3d", "devops"]
+      "tags": [
+        "linux",
+        "3d",
+        "devops"
+      ]
     }
   ],
   "links": [
@@ -126,9 +190,32 @@
       "accentBright": "#67E8F9",
       "accentDeep": "#0B3B47",
       "streakHighlight": "#8EF56B",
-      "squares": ["#131B1E", "#0B3B47", "#0E6D82", "#15A6BF", "#22D3EE"],
-      "portraitShades": ["#131B1E", "#092A33", "#0C4A5A", "#107288", "#169DB8", "#22D3EE", "#67E8F9", "#C5F8FE"],
-      "langColors": ["#22D3EE", "#38BDF8", "#8EF56B", "#A78BFA", "#F59E0B", "#FB7185", "#64748B"]
+      "squares": [
+        "#131B1E",
+        "#0B3B47",
+        "#0E6D82",
+        "#15A6BF",
+        "#22D3EE"
+      ],
+      "portraitShades": [
+        "#131B1E",
+        "#092A33",
+        "#0C4A5A",
+        "#107288",
+        "#169DB8",
+        "#22D3EE",
+        "#67E8F9",
+        "#C5F8FE"
+      ],
+      "langColors": [
+        "#22D3EE",
+        "#38BDF8",
+        "#8EF56B",
+        "#A78BFA",
+        "#F59E0B",
+        "#FB7185",
+        "#64748B"
+      ]
     },
     "light": {
       "card": "#F5FAFB",
@@ -141,9 +228,32 @@
       "accentBright": "#06B6D4",
       "accentDeep": "#0C4A5E",
       "streakHighlight": "#059669",
-      "squares": ["#E1EFF2", "#ADE7F2", "#59CFE6", "#0D93B3", "#085B73"],
-      "portraitShades": ["#E1EFF2", "#BEEEF7", "#84DDF0", "#3CC1DD", "#0F94B2", "#0B6E87", "#084D62", "#052E3C"],
-      "langColors": ["#0891B2", "#0284C7", "#15803D", "#7C3AED", "#D97706", "#E11D48", "#64748B"]
+      "squares": [
+        "#E1EFF2",
+        "#ADE7F2",
+        "#59CFE6",
+        "#0D93B3",
+        "#085B73"
+      ],
+      "portraitShades": [
+        "#E1EFF2",
+        "#BEEEF7",
+        "#84DDF0",
+        "#3CC1DD",
+        "#0F94B2",
+        "#0B6E87",
+        "#084D62",
+        "#052E3C"
+      ],
+      "langColors": [
+        "#0891B2",
+        "#0284C7",
+        "#15803D",
+        "#7C3AED",
+        "#D97706",
+        "#E11D48",
+        "#64748B"
+      ]
     }
   }
 }
